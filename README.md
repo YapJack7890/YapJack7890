@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi there 👋 I'm Yap Jack
 
-<!--
-**YapJack7890/YapJack7890** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science graduate interested in backend development, data engineering, and machine learning. I enjoy building systems that process data efficiently and turn raw information into useful applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Computer Science graduate from Multimedia University (MMU)
+- 💻 Focused on backend systems, data pipeline, machine learning, and data-driven applications
+- 🌏 Based in Malaysia
+
+---
+
+## 🛠️ Tech Stack
+- Programming: Python, Java
+- Databases: MySQL, SQL
+- Data: ETL concepts, data pipelines, Pandas
+- Tools: Git, GitHub
+- Frameworks: basic React, ASP.NET Core (learning)
+
+---
+
+I have a number of public repositories showcasing my projects in backend development, data engineering, and machine learning.
+
+---
+
+## 🎯 Current Focus
+- Improving backend development skills (APIs, system design)
+- Strengthening data engineering fundamentals
+
+---
+
+## 📫 Contact
+- Email: yapjack2333@gmail.com
+
+---
+
+⚡ Always learning and building
