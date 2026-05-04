@@ -1,6 +1,7 @@
 ## Hi there 👋 I'm Yap Jack
 
-I am a Computer Science graduate interested in backend development, data engineering, and machine learning. I enjoy building systems that process data efficiently and turn raw information into useful applications.
+I am a Computer Science graduate interested in backend development, data engineering, and machine learning. I enjoy building systems that process data efficiently and turn raw information into useful applications. I have a number of public repositories showcasing my projects in backend development, data engineering, and machine learning.
+
 
 ---
 
@@ -18,9 +19,6 @@ I am a Computer Science graduate interested in backend development, data enginee
 - Tools: Git, GitHub
 - Frameworks: basic React, ASP.NET Core (learning)
 
----
-
-I have a number of public repositories showcasing my projects in backend development, data engineering, and machine learning.
 
 ---
 
